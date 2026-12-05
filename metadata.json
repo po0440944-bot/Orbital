@@ -1,0 +1,6 @@
+{
+  "name": "Extracción Orbital",
+  "description": "Juego 3D de exploración y extracción cooperativa en una estación espacial futurista con modo saludable sin estrés, mapa táctico remoto y comunicación positiva.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Extracción Orbital</string>
+
+    <!-- HUD Labels -->
+    <string name="hud_shield">Escudo</string>
+    <string name="hud_oxygen">Oxígeno</string>
+    <string name="hud_orbit">Órbita</string>
+    <string name="hud_cores">Núcleos</string>
+    <string name="hud_terminal">Terminal</string>
+    <string name="hud_infinite">∞</string>
+    <string name="hud_menu_cd">Abrir menú de misión</string>
+
+    <!-- Pings -->
+    <string name="ping_advance_label">🤝 Avanzar</string>
+    <string name="ping_advance_msg">¡Equipo, avancemos juntos!</string>
+    <string name="ping_clear_label">🛡️ Despejado</string>
+    <string name="ping_clear_msg">Terminal: ¡Camino despejado!</string>
+    <string name="ping_cheer_label">⭐ Ánimo</string>
+    <string name="ping_cheer_msg">¡Excelente trabajo equipo!</string>
+
+    <!-- Touch Controls -->
+    <string name="btn_remote_map">MAPA\nREMOTO</string>
+    <string name="btn_laser_pulse">PULSO\nLÁSER</string>
+    <string name="cd_joystick">Control direccional de movimiento</string>
+    <string name="cd_remote_map">Abrir mapa táctico remoto</string>
+    <string name="cd_laser_pulse">Disparar pulso láser</string>
+
+    <!-- Terminal Modal -->
+    <string name="terminal_title">TERMINAL TÁCTICA REMOTA</string>
+    <string name="terminal_hint_doors">Puertas (Ámbar)</string>
+    <string name="terminal_hint_turrets">Torretas (Coral)</string>
+    <string name="terminal_instructions">Toca las Puertas (Ámbar) para abrir o las Torretas (Coral) para desactivar</string>
+    <string name="terminal_close">VOLVER AL EXPLORADOR</string>
+
+    <!-- Overlay / Modes -->
+    <string name="overlay_title">EXTRACCIÓN ORBITAL // EDICIÓN CONFORT</string>
+    <string name="overlay_subtitle">Explora una estación espacial futurista junto a tu escuadrón. Recupera los 3 Núcleos de Energía (Cian) y regresa a la Zona Segura (Azul).</string>
+    <string name="overlay_feature_1_title">Visuales cómodos</string>
+    <string name="overlay_feature_1_desc">Iluminación clara de alto contraste sin fatiga visual.</string>
+    <string name="overlay_feature_2_title">Juego saludable y seguro</string>
+    <string name="overlay_feature_2_desc">Sin violencia gráfica, comunicación positiva y modo sin límite de tiempo.</string>
+    <string name="btn_mode_relaxed">MODO SALUDABLE (SIN ESTRÉS)</string>
+    <string name="btn_mode_standard">MODO MISIÓN ESTÁNDAR</string>
+    <string name="btn_resume">REANUDAR EXPLORACIÓN</string>
+    <string name="btn_retry">EXPLORAR DE NUEVO</string>
+
+    <!-- Outcomes -->
+    <string name="victory_title">¡EXTRACCIÓN COMPLETADA!</string>
+    <string name="victory_desc">Tu escuadrón recuperó los 3 Núcleos de Energía y regresó a salvo a la Zona Segura.</string>
+    <string name="retreat_title">RETIRO DE SEGURIDAD ACTIVADO</string>
+    <string name="retreat_desc">El protocolo confort teletransportó al equipo a la base antes de agotar reservas. ¿Listo para otro intento?</string>
+    <string name="cd_hero_banner">Ilustración de estación espacial orbital futurista</string>
+</resources>

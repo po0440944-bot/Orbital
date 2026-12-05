@@ -1,0 +1,14 @@
+LOD list – lighter far-away versions (triangles)
+
+model                                         LOD0    LOD1    LOD2
+----------------------------------------------------------------------
+shima_bush_bougainvillea_01                    2648     946     484
+shima_bush_hibiscus_red_01                     2256     817     413
+shima_palm_coconut_a_01                        1914     756     426
+shima_palm_coconut_b_01                        2098     824     459
+shima_tree_dome_a_01                           2506    1048     620
+shima_spider_web_01                            2022       -       -   skip: no lighter version passes the look check
+shima_plant_flower_patch_a_01                  1178       -       -   skip: no lighter version passes the look check
+shima_island_game_240m_01                     10284       -       -   skip: no lighter version passes the look check
+
+Models not listed are already light and have no LOD.

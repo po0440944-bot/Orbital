@@ -1,0 +1,771 @@
+{
+ "product": "Low Poly Island Insects – 21 Rigged Animated Bugs, Butterflies, Fireflies",
+ "version": "1.0.0",
+ "format": "Blend",
+ "count_models": 34,
+ "total_tris": 42533,
+ "grid_m": 1.0,
+ "palette": {
+  "png": "palette/palette32_tone.png",
+  "json": "palette/palette32.json"
+ },
+ "front": "Blender -Y = glTF/Godot +Z",
+ "created_with_ai": true,
+ "price_usd": 0.0,
+ "assets": [
+  {
+   "id": "shima_anthill_01",
+   "name": "Anthill",
+   "group": "4b Nature props: nests, hive, web, burrows, feathers",
+   "tris": 658,
+   "bbox_min": [
+    -0.5981,
+    -0.5231,
+    -0.0356
+   ],
+   "bbox_max": [
+    0.55,
+    0.5231,
+    0.31
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_anthill_01.blend"
+  },
+  {
+   "id": "shima_spider_web_01",
+   "name": "Spider web (tears when you walk through)",
+   "group": "4b Nature props: nests, hive, web, burrows, feathers",
+   "tris": 2022,
+   "bbox_min": [
+    -0.9913,
+    -0.6376,
+    -0.1974
+   ],
+   "bbox_max": [
+    0.9643,
+    0.6221,
+    2.2055
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [
+    "shima_spider_web_01_plants"
+   ],
+   "markers": [],
+   "file": "models/shima_spider_web_01.blend"
+  },
+  {
+   "id": "shima_termite_mound_01",
+   "name": "Termite mound",
+   "group": "4b Nature props: nests, hive, web, burrows, feathers",
+   "tris": 404,
+   "bbox_min": [
+    -0.845,
+    -0.75,
+    -0.1516
+   ],
+   "bbox_max": [
+    0.75,
+    0.75,
+    2.3
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_termite_mound_01.blend"
+  },
+  {
+   "id": "shima_ant_01",
+   "name": "Ant",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 284,
+   "bbox_min": [
+    -0.0075,
+    -0.0222,
+    -0.0002
+   ],
+   "bbox_max": [
+    0.0075,
+    0.014,
+    0.0092
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_ant_01.blend"
+  },
+  {
+   "id": "shima_ant_leafcutter_01",
+   "name": "Ant leafcutter",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 304,
+   "bbox_min": [
+    -0.0075,
+    -0.0222,
+    -0.0002
+   ],
+   "bbox_max": [
+    0.0075,
+    0.014,
+    0.0327
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_ant_leafcutter_01.blend"
+  },
+  {
+   "id": "shima_bee_01",
+   "name": "Bee",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 422,
+   "bbox_min": [
+    -0.027,
+    -0.0202,
+    -0.0112
+   ],
+   "bbox_max": [
+    0.027,
+    0.019,
+    0.0058
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_bee_01.blend"
+  },
+  {
+   "id": "shima_beetle_rhino_01",
+   "name": "Beetle rhino",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 600,
+   "bbox_min": [
+    -0.0313,
+    -0.087,
+    -0.0009
+   ],
+   "bbox_max": [
+    0.0313,
+    0.0491,
+    0.0659
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_beetle_rhino_01.blend"
+  },
+  {
+   "id": "shima_beetle_stag_01",
+   "name": "Beetle stag",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 604,
+   "bbox_min": [
+    -0.0274,
+    -0.0798,
+    -0.0008
+   ],
+   "bbox_max": [
+    0.0274,
+    0.0452,
+    0.0232
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_beetle_stag_01.blend"
+  },
+  {
+   "id": "shima_butterfly_blue_01",
+   "name": "Butterfly blue",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 656,
+   "bbox_min": [
+    -0.0728,
+    -0.0644,
+    -0.012
+   ],
+   "bbox_max": [
+    0.0728,
+    0.0392,
+    0.005
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_butterfly_blue_01.blend"
+  },
+  {
+   "id": "shima_butterfly_orange_01",
+   "name": "Butterfly orange",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 752,
+   "bbox_min": [
+    -0.052,
+    -0.046,
+    -0.0086
+   ],
+   "bbox_max": [
+    0.052,
+    0.028,
+    0.0036
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_butterfly_orange_01.blend"
+  },
+  {
+   "id": "shima_butterfly_swallowtail_01",
+   "name": "Butterfly swallowtail",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 704,
+   "bbox_min": [
+    -0.0564,
+    -0.048,
+    -0.0103
+   ],
+   "bbox_max": [
+    0.0564,
+    0.0492,
+    0.0043
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_butterfly_swallowtail_01.blend"
+  },
+  {
+   "id": "shima_butterfly_white_01",
+   "name": "Butterfly white",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 560,
+   "bbox_min": [
+    -0.0304,
+    -0.0256,
+    -0.0068
+   ],
+   "bbox_max": [
+    0.0304,
+    0.016,
+    0.0029
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_butterfly_white_01.blend"
+  },
+  {
+   "id": "shima_butterfly_yellow_01",
+   "name": "Butterfly yellow",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 608,
+   "bbox_min": [
+    -0.0342,
+    -0.0288,
+    -0.0077
+   ],
+   "bbox_max": [
+    0.0342,
+    0.018,
+    0.0032
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_butterfly_yellow_01.blend"
+  },
+  {
+   "id": "shima_caterpillar_01",
+   "name": "Caterpillar",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 704,
+   "bbox_min": [
+    -0.0058,
+    -0.0381,
+    -0.0004
+   ],
+   "bbox_max": [
+    0.0058,
+    0.0379,
+    0.017
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_caterpillar_01.blend"
+  },
+  {
+   "id": "shima_cicada_01",
+   "name": "Cicada",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 380,
+   "bbox_min": [
+    -0.0166,
+    -0.0287,
+    -0.0003
+   ],
+   "bbox_max": [
+    0.0166,
+    0.0452,
+    0.0155
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_cicada_01.blend"
+  },
+  {
+   "id": "shima_dragonfly_blue_01",
+   "name": "Dragonfly blue",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 586,
+   "bbox_min": [
+    -0.0868,
+    -0.0279,
+    -0.0156
+   ],
+   "bbox_max": [
+    0.0868,
+    0.0728,
+    0.0084
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_dragonfly_blue_01.blend"
+  },
+  {
+   "id": "shima_dragonfly_red_01",
+   "name": "Dragonfly red",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 586,
+   "bbox_min": [
+    -0.0744,
+    -0.0239,
+    -0.0134
+   ],
+   "bbox_max": [
+    0.0744,
+    0.0624,
+    0.0072
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_dragonfly_red_01.blend"
+  },
+  {
+   "id": "shima_firefly_01",
+   "name": "Firefly",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 580,
+   "bbox_min": [
+    -0.0092,
+    -0.0182,
+    -0.0009
+   ],
+   "bbox_max": [
+    0.0092,
+    0.0207,
+    0.0069
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_firefly_01.blend"
+  },
+  {
+   "id": "shima_grasshopper_01",
+   "name": "Grasshopper",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 322,
+   "bbox_min": [
+    -0.0148,
+    -0.0529,
+    -0.0005
+   ],
+   "bbox_max": [
+    0.0148,
+    0.0384,
+    0.0265
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_grasshopper_01.blend"
+  },
+  {
+   "id": "shima_ladybug_01",
+   "name": "Ladybug",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 675,
+   "bbox_min": [
+    -0.0095,
+    -0.0142,
+    -0.0002
+   ],
+   "bbox_max": [
+    0.0095,
+    0.0133,
+    0.0103
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_ladybug_01.blend"
+  },
+  {
+   "id": "shima_mantis_01",
+   "name": "Mantis",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 436,
+   "bbox_min": [
+    -0.0284,
+    -0.0423,
+    -0.0003
+   ],
+   "bbox_max": [
+    0.0284,
+    0.056,
+    0.0743
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_mantis_01.blend"
+  },
+  {
+   "id": "shima_moth_moon_01",
+   "name": "Moth moon",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 656,
+   "bbox_min": [
+    -0.0896,
+    -0.0482,
+    -0.0137
+   ],
+   "bbox_max": [
+    0.0896,
+    0.0384,
+    0.0057
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_moth_moon_01.blend"
+  },
+  {
+   "id": "shima_snail_01",
+   "name": "Snail",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 510,
+   "bbox_min": [
+    -0.0149,
+    -0.0465,
+    0.0006
+   ],
+   "bbox_max": [
+    0.0096,
+    0.0432,
+    0.0519
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_snail_01.blend"
+  },
+  {
+   "id": "shima_spider_01",
+   "name": "Spider",
+   "group": "9 Insects and small creatures (rigged, animated)",
+   "tris": 316,
+   "bbox_min": [
+    -0.0555,
+    -0.0645,
+    -0.0005
+   ],
+   "bbox_max": [
+    0.0555,
+    0.0505,
+    0.0333
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_spider_01.blend"
+  },
+  {
+   "id": "shima_bush_bougainvillea_01",
+   "name": "Bush bougainvillea (bonus: dresses the sample island)",
+   "group": "0 Bonus stage dressing",
+   "tris": 2650,
+   "bbox_min": [
+    -1.0906,
+    -1.253,
+    -0.1114
+   ],
+   "bbox_max": [
+    1.445,
+    1.329,
+    1.7169
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [
+    "shima_bush_bougainvillea_01_leaves"
+   ],
+   "markers": [],
+   "file": "models/shima_bush_bougainvillea_01.blend"
+  },
+  {
+   "id": "shima_bush_hibiscus_red_01",
+   "name": "Bush hibiscus red (bonus: dresses the sample island)",
+   "group": "0 Bonus stage dressing",
+   "tris": 2258,
+   "bbox_min": [
+    -0.813,
+    -0.9023,
+    -0.1096
+   ],
+   "bbox_max": [
+    0.8155,
+    0.9693,
+    1.6071
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [
+    "shima_bush_hibiscus_red_01_leaves"
+   ],
+   "markers": [],
+   "file": "models/shima_bush_hibiscus_red_01.blend"
+  },
+  {
+   "id": "shima_palm_coconut_a_01",
+   "name": "Coconut palm A (coconuts drop when you shake it) (bonus: dresses the sample island)",
+   "group": "0 Bonus stage dressing",
+   "tris": 1916,
+   "bbox_min": [
+    -5.0752,
+    -4.5347,
+    -0.3817
+   ],
+   "bbox_max": [
+    3.4871,
+    3.9964,
+    11.83
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [
+    "shima_palm_coconut_a_01_crown",
+    "shima_palm_coconut_a_01_nut_1",
+    "shima_palm_coconut_a_01_nut_2",
+    "shima_palm_coconut_a_01_nut_3",
+    "shima_palm_coconut_a_01_nut_4",
+    "shima_palm_coconut_a_01_nut_5"
+   ],
+   "markers": [],
+   "file": "models/shima_palm_coconut_a_01.blend"
+  },
+  {
+   "id": "shima_palm_coconut_b_01",
+   "name": "Palm coconut b (bonus: dresses the sample island)",
+   "group": "0 Bonus stage dressing",
+   "tris": 2100,
+   "bbox_min": [
+    -8.1529,
+    -4.2678,
+    -0.3925
+   ],
+   "bbox_max": [
+    0.401,
+    5.0446,
+    15.1178
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [
+    "shima_palm_coconut_b_01_crown",
+    "shima_palm_coconut_b_01_nut_1",
+    "shima_palm_coconut_b_01_nut_2",
+    "shima_palm_coconut_b_01_nut_3",
+    "shima_palm_coconut_b_01_nut_4",
+    "shima_palm_coconut_b_01_nut_5"
+   ],
+   "markers": [],
+   "file": "models/shima_palm_coconut_b_01.blend"
+  },
+  {
+   "id": "shima_plant_beach_grass_01",
+   "name": "Plant beach grass (bonus: dresses the sample island)",
+   "group": "0 Bonus stage dressing",
+   "tris": 842,
+   "bbox_min": [
+    -0.7197,
+    -0.6947,
+    -0.0446
+   ],
+   "bbox_max": [
+    0.7073,
+    0.9789,
+    0.4758
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [
+    "shima_plant_beach_grass_01_leaves"
+   ],
+   "markers": [],
+   "file": "models/shima_plant_beach_grass_01.blend"
+  },
+  {
+   "id": "shima_plant_flower_patch_a_01",
+   "name": "Plant flower patch a (bonus: dresses the sample island)",
+   "group": "0 Bonus stage dressing",
+   "tris": 1178,
+   "bbox_min": [
+    -0.8458,
+    -0.8314,
+    -0.0392
+   ],
+   "bbox_max": [
+    0.8027,
+    0.6602,
+    0.3966
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [
+    "shima_plant_flower_patch_a_01_leaves"
+   ],
+   "markers": [],
+   "file": "models/shima_plant_flower_patch_a_01.blend"
+  },
+  {
+   "id": "shima_plant_jungle_grass_01",
+   "name": "Plant jungle grass (bonus: dresses the sample island)",
+   "group": "0 Bonus stage dressing",
+   "tris": 962,
+   "bbox_min": [
+    -1.0018,
+    -1.0539,
+    -0.3649
+   ],
+   "bbox_max": [
+    1.1203,
+    1.1362,
+    0.7532
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [
+    "shima_plant_jungle_grass_01_leaves"
+   ],
+   "markers": [],
+   "file": "models/shima_plant_jungle_grass_01.blend"
+  },
+  {
+   "id": "shima_tree_dome_a_01",
+   "name": "Tree dome a (bonus: dresses the sample island)",
+   "group": "0 Bonus stage dressing",
+   "tris": 2508,
+   "bbox_min": [
+    -5.3563,
+    -4.9821,
+    -0.4099
+   ],
+   "bbox_max": [
+    5.4855,
+    5.6672,
+    13.8124
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [
+    "shima_tree_dome_a_01_crown"
+   ],
+   "markers": [],
+   "file": "models/shima_tree_dome_a_01.blend"
+  },
+  {
+   "id": "shima_island_game_240m_01",
+   "name": "Bonus: bare game-size island 240 m (the stage of the Godot sample – dress it with this pack)",
+   "group": "0 Bonus stage island",
+   "tris": 10284,
+   "bbox_min": [
+    -120.4946,
+    -175.2987,
+    -5.4981
+   ],
+   "bbox_max": [
+    124.4896,
+    161.9602,
+    61.5603
+   ],
+   "materials": [
+    "palette32"
+   ],
+   "moving_parts": [],
+   "markers": [],
+   "file": "models/shima_island_game_240m_01.blend"
+  }
+ ]
+}

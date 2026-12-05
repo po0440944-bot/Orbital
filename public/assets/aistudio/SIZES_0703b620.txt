@@ -1,0 +1,35 @@
+Sizes (W x D x H in cm, Blender X x Y x Z) and triangle counts
+
+shima_anthill_01                               115 x     105 x     35      658 tris   Anthill
+shima_spider_web_01                            196 x     126 x    240     2022 tris   Spider web (tears when you walk through)
+shima_termite_mound_01                         160 x     150 x    245      404 tris   Termite mound
+shima_ant_01                                     2 x       4 x      1      284 tris   Ant
+shima_ant_leafcutter_01                          2 x       4 x      3      304 tris   Ant leafcutter
+shima_bee_01                                     5 x       4 x      2      422 tris   Bee
+shima_beetle_rhino_01                            6 x      14 x      7      600 tris   Beetle rhino
+shima_beetle_stag_01                             5 x      12 x      2      604 tris   Beetle stag
+shima_butterfly_blue_01                         15 x      10 x      2      656 tris   Butterfly blue
+shima_butterfly_orange_01                       10 x       7 x      1      752 tris   Butterfly orange
+shima_butterfly_swallowtail_01                  11 x      10 x      1      704 tris   Butterfly swallowtail
+shima_butterfly_white_01                         6 x       4 x      1      560 tris   Butterfly white
+shima_butterfly_yellow_01                        7 x       5 x      1      608 tris   Butterfly yellow
+shima_caterpillar_01                             1 x       8 x      2      704 tris   Caterpillar
+shima_cicada_01                                  3 x       7 x      2      380 tris   Cicada
+shima_dragonfly_blue_01                         17 x      10 x      2      586 tris   Dragonfly blue
+shima_dragonfly_red_01                          15 x       9 x      2      586 tris   Dragonfly red
+shima_firefly_01                                 2 x       4 x      1      580 tris   Firefly
+shima_grasshopper_01                             3 x       9 x      3      322 tris   Grasshopper
+shima_ladybug_01                                 2 x       3 x      1      675 tris   Ladybug
+shima_mantis_01                                  6 x      10 x      7      436 tris   Mantis
+shima_moth_moon_01                              18 x       9 x      2      656 tris   Moth moon
+shima_snail_01                                   2 x       9 x      5      510 tris   Snail
+shima_spider_01                                 11 x      12 x      3      316 tris   Spider
+shima_bush_bougainvillea_01                    254 x     258 x    183     2650 tris   Bush bougainvillea (bonus: dresses the sample island)
+shima_bush_hibiscus_red_01                     163 x     187 x    172     2258 tris   Bush hibiscus red (bonus: dresses the sample island)
+shima_palm_coconut_a_01                        856 x     853 x   1221     1916 tris   Coconut palm A (coconuts drop when you shake it) (bonus: dresses the sample island)
+shima_palm_coconut_b_01                        855 x     931 x   1551     2100 tris   Palm coconut b (bonus: dresses the sample island)
+shima_plant_beach_grass_01                     143 x     167 x     52      842 tris   Plant beach grass (bonus: dresses the sample island)
+shima_plant_flower_patch_a_01                  165 x     149 x     44     1178 tris   Plant flower patch a (bonus: dresses the sample island)
+shima_plant_jungle_grass_01                    212 x     219 x    112      962 tris   Plant jungle grass (bonus: dresses the sample island)
+shima_tree_dome_a_01                          1084 x    1065 x   1422     2508 tris   Tree dome a (bonus: dresses the sample island)
+shima_island_game_240m_01                    24498 x   33726 x   6706    10284 tris   Bonus: bare game-size island 240 m (the stage of the Godot sample – dress it with this pack)

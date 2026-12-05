@@ -1,0 +1,39 @@
+Moving parts (positions in metres, model space). Blender axes: X right, Y back, Z up; glTF / Godot: X right, Y up, Z front.
+Each moving part is a child object whose ORIGIN is the pivot. Markers are empties.
+
+shima_spider_web_01  (Spider web (tears when you walk through))
+  part   shima_spider_web_01_plants: pivot Blender [0.0, 0.0, 0.0] / glTF [0.0, 0.0, -0.0] - sways in the wind about X by +-2.0 deg (random gusts)
+
+shima_bush_bougainvillea_01  (Bush bougainvillea (bonus: dresses the sample island))
+  part   shima_bush_bougainvillea_01_leaves: pivot Blender [0.0, 0.0, 0.57] / glTF [0.0, 0.57, -0.0] - sways in the wind about X by +-2.0 deg (random gusts)
+
+shima_bush_hibiscus_red_01  (Bush hibiscus red (bonus: dresses the sample island))
+  part   shima_bush_hibiscus_red_01_leaves: pivot Blender [0.0, 0.0, 0.51] / glTF [0.0, 0.51, -0.0] - sways in the wind about X by +-2.0 deg (random gusts)
+
+shima_palm_coconut_a_01  (Coconut palm A (coconuts drop when you shake it) (bonus: dresses the sample island))
+  part   shima_palm_coconut_a_01_crown: pivot Blender [-0.9, -0.36, 8.987] / glTF [-0.9, 8.987, 0.36] - sways in the wind about X by +-4.0 deg (random gusts)
+  part   shima_palm_coconut_a_01_nut_1: pivot Blender [-1.1631, -0.3794, 8.532] / glTF [-1.1631, 8.532, 0.3794] - the coconuts drop when the trunk is hit (each one is its own node: nut_1 .. nut_n)
+  part   shima_palm_coconut_a_01_nut_2: pivot Blender [-0.7733, -0.4642, 8.6045] / glTF [-0.7733, 8.6045, 0.4642] - the coconuts drop when the trunk is hit (each one is its own node: nut_1 .. nut_n)
+  part   shima_palm_coconut_a_01_nut_3: pivot Blender [-0.8874, -0.1846, 8.6038] / glTF [-0.8874, 8.6038, 0.1846] - the coconuts drop when the trunk is hit (each one is its own node: nut_1 .. nut_n)
+  part   shima_palm_coconut_a_01_nut_4: pivot Blender [-1.0514, -0.4172, 8.6593] / glTF [-1.0514, 8.6593, 0.4172] - the coconuts drop when the trunk is hit (each one is its own node: nut_1 .. nut_n)
+  part   shima_palm_coconut_a_01_nut_5: pivot Blender [-0.737, -0.4418, 8.5316] / glTF [-0.737, 8.5316, 0.4418] - the coconuts drop when the trunk is hit (each one is its own node: nut_1 .. nut_n)
+
+shima_palm_coconut_b_01  (Palm coconut b (bonus: dresses the sample island))
+  part   shima_palm_coconut_b_01_crown: pivot Blender [-3.91, 0.69, 11.3305] / glTF [-3.91, 11.3305, -0.69] - sways in the wind about X by +-4.0 deg (random gusts)
+  part   shima_palm_coconut_b_01_nut_1: pivot Blender [-4.1298, 0.6806, 10.9233] / glTF [-4.1298, 10.9233, -0.6806] - the coconuts drop when the trunk is hit (each one is its own node: nut_1 .. nut_n)
+  part   shima_palm_coconut_b_01_nut_2: pivot Blender [-3.7256, 0.519, 11.0152] / glTF [-3.7256, 11.0152, -0.519] - the coconuts drop when the trunk is hit (each one is its own node: nut_1 .. nut_n)
+  part   shima_palm_coconut_b_01_nut_3: pivot Blender [-3.7791, 0.9526, 10.8313] / glTF [-3.7791, 10.8313, -0.9526] - the coconuts drop when the trunk is hit (each one is its own node: nut_1 .. nut_n)
+  part   shima_palm_coconut_b_01_nut_4: pivot Blender [-4.1083, 0.6111, 10.9881] / glTF [-4.1083, 10.9881, -0.6111] - the coconuts drop when the trunk is hit (each one is its own node: nut_1 .. nut_n)
+  part   shima_palm_coconut_b_01_nut_5: pivot Blender [-3.6899, 0.5659, 11.0212] / glTF [-3.6899, 11.0212, -0.5659] - the coconuts drop when the trunk is hit (each one is its own node: nut_1 .. nut_n)
+
+shima_plant_beach_grass_01  (Plant beach grass (bonus: dresses the sample island))
+  part   shima_plant_beach_grass_01_leaves: pivot Blender [0.0, 0.0, 0.0] / glTF [0.0, 0.0, -0.0] - sways in the wind about X by +-2.0 deg (random gusts)
+
+shima_plant_flower_patch_a_01  (Plant flower patch a (bonus: dresses the sample island))
+  part   shima_plant_flower_patch_a_01_leaves: pivot Blender [0.0, 0.0, 0.0] / glTF [0.0, 0.0, -0.0] - sways in the wind about X by +-2.0 deg (random gusts)
+
+shima_plant_jungle_grass_01  (Plant jungle grass (bonus: dresses the sample island))
+  part   shima_plant_jungle_grass_01_leaves: pivot Blender [0.0, 0.0, 0.0] / glTF [0.0, 0.0, -0.0] - sways in the wind about X by +-2.0 deg (random gusts)
+
+shima_tree_dome_a_01  (Tree dome a (bonus: dresses the sample island))
+  part   shima_tree_dome_a_01_crown: pivot Blender [0.0, 0.0, 7.0] / glTF [0.0, 7.0, -0.0] - sways in the wind about X by +-4.0 deg (random gusts)
